@@ -1,0 +1,26 @@
+<!--
+  Fragmentos para pegar en el repo abaxgrid/gazettepro (index.html).
+  Usan las clases y variables que esa página ya define (.sheet, .label, .btn, .folio, --registry...),
+  así que respetan el modo claro y oscuro. No subir esta carpeta _snippets.
+-->
+
+<!-- 1) Pestaña en la barra de secciones (.tabs-row), al final -->
+<a href="/gazetteprowebinars/"><span class="n">§W</span><span data-es>Webinars</span><span data-en>Webinars</span><span data-pt>Webinars</span></a>
+
+<!-- 2) Bloque «Próximo webinar»: pegar como primera <section> dentro de <main><div class="wrap"> -->
+<section aria-labelledby="gp-wb">
+  <div class="sheet" style="grid-template-columns:minmax(0,220px) 1fr;align-items:center;gap:18px;border-left:4px solid var(--seal)">
+    <a href="/gazetteprowebinars/agenda-tributaria-2027/"><img src="/gazetteprowebinars/agenda-tributaria-2027/og.jpg" alt="Agenda tributaria global 2027, lunes 14 de diciembre" width="1200" height="630" loading="lazy" style="width:100%;height:auto;border-radius:4px;display:block"></a>
+    <div style="display:grid;gap:6px">
+      <p class="label" style="color:var(--seal)"><span data-es>GazettePro Webinars · Próximo</span><span data-en>GazettePro Webinars · Next</span><span data-pt>GazettePro Webinars · Próximo</span></p>
+      <h3 id="gp-wb">Agenda tributaria global 2027: qué esperar para Venezuela</h3>
+      <p><span data-es>Lunes 14 de diciembre · 8:00 pm Caracas · 7:00 pm Panamá · LinkedIn Live · gratuito</span><span data-en>Monday, December 14 · 8:00 pm Caracas · LinkedIn Live · free · in Spanish</span><span data-pt>Segunda, 14 de dezembro · 20h Caracas · LinkedIn Live · gratuito · em espanhol</span></p>
+      <p style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px">
+        <a class="btn solid" href="https://tally.so/r/YjQ7o6?utm_source=gazettepro&amp;utm_medium=home" target="_blank" rel="noopener"><span data-es>Inscribirme</span><span data-en>Register</span><span data-pt>Inscrever-me</span></a>
+        <a href="/gazetteprowebinars/" style="align-self:center"><span data-es>Todos los webinars</span><span data-en>All webinars</span><span data-pt>Todos os webinars</span></a>
+      </p>
+    </div>
+  </div>
+</section>
+<!-- En pantallas angostas, si la imagen y el texto quedan apretados, agregar al <style> de la página:
+@media (max-width:600px){ section[aria-labelledby="gp-wb"] .sheet{grid-template-columns:1fr!important} } -->
