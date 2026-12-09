@@ -84,3 +84,8 @@ footer a{color:var(--muted)}
 .brandrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .mast .ag{color:var(--on-registry)}
 .mast .promise{color:#B9C9D8}.mast .promise em{color:#7aa7ff}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.prod{text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.prod:hover{border-color:var(--registry);transform:translateY(-2px)}
+.prod .go{font:500 13px var(--f-mono);color:var(--registry);margin-top:auto}
+@media (prefers-reduced-motion:reduce){.prod{transition:none}.prod:hover{transform:none}}
